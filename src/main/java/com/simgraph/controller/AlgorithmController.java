@@ -76,7 +76,7 @@ public class AlgorithmController {
             case "kosaraju"           -> new Kosaraju().execute(graph);
             case "topological_sort"   -> new TopologicalSort().execute(graph);
             case "hierholzer"         -> new Hierholzer().execute(graph);
-            case "cut_vertices"       -> new CutVertices().execute(graph);
+            case "cut_vertices"       -> new CutVertices().execute((GraphAdjacency)absGraph, src);
             case "blocks"             -> new Blocks().execute(graph);
             case "edge_classification"-> new EdgeClassification().execute(graph);
             case "transitive_closure" -> new TransitiveClosure().execute(graph);

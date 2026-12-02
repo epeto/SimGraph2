@@ -13,3 +13,5 @@ Comando para ejecutar:
 - DFS
 - Dijkstra
 - Bellman Ford
+- Floyd-Warshall
+- Vértices de corte y puentes
